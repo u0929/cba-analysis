@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBA辽粤大战网络讨论 - 项目成果展示</title>
+    <style>
+        /* 全局样式 */
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* 容器 */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* 头部区域 */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 10px;
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+
+        /* 内容区域 */
+        .content {
+            padding: 40px;
+        }
+
+        /* 项目概述部分 */
+        .section-title {
+            border-left: 5px solid #2a5298;
+            padding-left: 15px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            color: #2c3e50;
+        }
+
+        .overview-text {
+            text-align: justify;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        /* 图片展示区域 */
+        .image-showcase {
+            width: 100%;
+            margin: 20px 0;
+            text-align: center;
+            border: 1px dashed #ccc;
+            padding: 10px;
+            background-color: #fafafa;
+        }
+
+        .image-showcase img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .caption {
+            margin-top: 10px;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        /* FineBI 跳转按钮 */
+        .bi-link-section {
+            text-align: center;
+            margin: 40px 0;
+            padding: 30px;
+            background-color: #eef2f7;
+            border-radius: 8px;
+        }
+
+        .btn-finebi {
+            display: inline-block;
+            background-color: #ff6b00; /* FineBI 橙色风格 */
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.2em;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            font-weight: bold;
+        }
+
+        .btn-finebi:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 0, 0.4);
+        }
+
+        /* 页脚 */
+        footer {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- 1. 标题和项目概述 -->
+    <header>
+        <h1>CBA辽粤大战网络讨论分析</h1>
+        <p>基于微博与虎扑平台的大数据分析与可视化报告</p>
+    </header>
+
+    <div class="content">
+        <h2 class="section-title">项目背景与概述</h2>
+        <div class="overview-text">
+            <p>本项目旨在深入分析CBA联赛中备受瞩目的"辽粤大战"在网络舆论场中的表现。通过抓取和分析<strong>微博</strong>与<strong>虎扑</strong>两大主流平台的讨论数据，我们探究了球迷的情感倾向、地域分布以及话题关注点。</p>
+            <p>从数据来看，辽粤大战延续了"宿敌对决"的高热度。虎扑作为垂直社区，更聚焦于战术分析与球员点评；而微博平台则具有更强的扩散性，涵盖了赛场内外的广泛话题。本报告整合了Excel统计数据与FineBI可视化图表，全方位展示了这场篮球盛宴背后的数据故事。</p>
+        </div>
+
+        <!-- 2. 图片展示 (装饰或部分组件展示) -->
+        <h2 class="section-title">数据可视化概览</h2>
+        <div class="image-showcase">
+            
+            <img src="dashboard.png" alt="FineBI 仪表板截图预览">
+            <div class="caption">图1：CBA辽粤大战网络讨论 FineBI 仪表板核心视图</div>
+        </div>
+
+        <!-- 3. 超级链接 FineBI 仪表板 -->
+        <div class="bi-link-section">
+            <h3>查看交互式数据分析报告</h3>
+            <p style="margin-bottom: 20px; color: #666;">点击下方按钮访问完整的 FineBI 动态仪表板</p>
+            <a href="https://demo.fanruan.com/webroot/decision/v5/design/report/9cefde87055c42c8a5591741b4314043/view" target="_blank" class="btn-finebi">访问 FineBI 仪表板 >></a>
+        </div>
+    </div>
+
+    <!-- 4. 页面下方有版权符号和小组名 -->
+    <footer>
+        <p>2026 计算机大作业 | 制作小组：<strong>工管三班第六小组</strong></p>
+    </footer>
+</div>
+
+</body>
+</html>
